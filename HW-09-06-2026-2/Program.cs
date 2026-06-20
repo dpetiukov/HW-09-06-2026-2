@@ -21,7 +21,7 @@
     private string Description
     {
         get { return _description; }
-        set { _yearOfFounding = value }
+        set { _description = value; }
     }
 
     private int PhoneNumber
